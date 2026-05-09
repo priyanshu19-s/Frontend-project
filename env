@@ -1,0 +1,7 @@
+# Copy .env.example to .env and fill in MONGO_URI for persistent storage
+# Leave MONGO_URI blank to use in-memory DB (data resets on restart)
+
+MONGO_URI=mongodb://127.0.0.1:27017/annotationdb
+
+
+PORT=3001
